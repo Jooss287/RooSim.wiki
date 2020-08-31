@@ -3,6 +3,10 @@
 
 ## 공통 공식
 * [Status](https://github.com/Jooss287/RooSim/wiki/Status)  
+    * 스테이터스ATK
+    * 스테이터스MATK
+    * 스테이터스DEF
+    * 스테이터스MDEF
 * [ATK]()  
 * [MATK]()  
 * [DEF]()  
