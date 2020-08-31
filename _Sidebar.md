@@ -1,27 +1,27 @@
 # [Home](Home)
 ### 공통 공식
 
- [Status](Status)	
+* [Status](Status)	
 
- [ATK](ATK)	
+* [ATK](ATK)	
 
- [MATK](MATK)	
+* [MATK](MATK)	
 
- [DEF](DEF)	
+* [DEF](DEF)	
 
- [MDEF](MDEF)	
+* [MDEF](MDEF)	
 
 # 직업별 공식
- [LoadKnight](LoadKnight)
+* [LoadKnight](LoadKnight)
 
- [WhiteSmith](WhiteSmith)	
+* [WhiteSmith](WhiteSmith)	
 
- [AssassinCross](AssassinCross)	
+* [AssassinCross](AssassinCross)	
 
- [Sniper](Sniper)	
+* [Sniper](Sniper)	
 
- [HighWizard](HighWizard)	
+* [HighWizard](HighWizard)	
 
- [HighPrist](HighPrist)	
+* [HighPrist](HighPrist)	
 
 # [Contact to us](Contect_to_us)
