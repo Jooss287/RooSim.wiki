@@ -5,6 +5,10 @@
 ```
 스테이터스ATK = STR + 0.2*(DEX+LUK) + 0.25*BaseLevel
 ```
+스나이퍼가 원거리 공격으로 판단하여 DEX에 따라 데미지가 증가합니다.
+```
+스테이터스ATK[Sniper] = DEX + 0.2*(STR+LUK) + 0.25*BaseLevel
+```
 ## MATK
 ```
 스테이터스MATK = INT*1.5 + LUK*0.3 + DEX*0.2 + (BaseLevel영향 실험 필요)
