@@ -3,8 +3,6 @@
 
 ## 공통 공식
 * [Status]()  
-    * [Status ATK]()  
-    * [Status MATK]()  
 * [ATK]()  
 * [MATK]()  
 * [DEF]()  
@@ -12,4 +10,8 @@
 
 ## 직업별 공식
 * [LoadKnight]()
-* []()
+* [WhiteSmith]()
+* [AssassinCross]()
+* [Sniper]()
+* [HighWizard]()
+* [HighPrist]()
