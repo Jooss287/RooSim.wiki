@@ -19,3 +19,7 @@
 * [Sniper]()
 * [HighWizard]()
 * [HighPrist]()
+
+## 질문사항이나 수정사항이 있을 경우
+***
+[Talk to us]()을 참고하여 연락 바랍니다.
