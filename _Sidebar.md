@@ -24,4 +24,4 @@
 
 * [HighPrist](HighPrist)	
 
-## [Contact to us](https://github.com/Jooss287/RooSim/wiki/Contact-to-us)
+## [Contact to us](Contact-to-us)
