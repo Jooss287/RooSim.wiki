@@ -7,17 +7,17 @@
     * 스테이터스DEF
     * 스테이터스MDEF
 * [ATK](ATK)  
-* [MATK](MATK)  
-* [DEF](DEF)  
-* [MDEF](MDEF)  
+* [~~MATK~~](MATK)  
+* [~~DEF~~](DEF)  
+* [~~MDEF~~](MDEF)  
 
 ## 직업별 공식
 * [로드나이트](LoadKnight)
-* [화이트스미스](WhiteSmith)
-* [어세신크로스](AssassinCross)
-* [스나이퍼](Sniper)
-* [하이위저드](HighWizard)
-* [하이프리스트](HighPrist)
+* [~~화이트스미스~~](WhiteSmith)
+* [~~어세신크로스~~](AssassinCross)
+* [~~스나이퍼~~](Sniper)
+* [~~하이위저드~~](HighWizard)
+* [~~하이프리스트~~](HighPrist)
 
 ## 질문사항이나 수정사항이 있을 경우
 [Contact to us](Contact-to-us)을 참고하여 연락 바랍니다.
