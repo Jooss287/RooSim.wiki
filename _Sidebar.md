@@ -1,4 +1,4 @@
-# [Home](Home)
+## [Home](Home)
 ### 공통 공식
 
 * [Status](Status)	
@@ -24,4 +24,4 @@
 
 * [HighPrist](HighPrist)	
 
-# [Contact to us](Contect_to_us)
+## [Contact to us](Contect_to_us)
