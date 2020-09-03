@@ -7,7 +7,7 @@
 * [MDEF](MDEF)	
 
 # 직업별 공식
-* [LoadKnight](LoadKnight)
+* [LordKnight](LordKnight)
 * [WhiteSmith](WhiteSmith)	
 * [AssassinCross](AssassinCross)	
 * [Sniper](Sniper)	
