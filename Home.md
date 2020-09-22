@@ -12,7 +12,7 @@
 * [~~MDEF~~](MDEF)  
 
 ## 직업별 공식
-* [로드나이트](LoadKnight)
+* [로드나이트](LordKnight)
 * [~~화이트스미스~~](WhiteSmith)
 * [~~어세신크로스~~](AssassinCross)
 * [~~스나이퍼~~](Sniper)
