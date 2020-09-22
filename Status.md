@@ -12,5 +12,7 @@
 스테이터스MATK = INT*1.5 + LUK*0.3 + DEX*0.2 + (BaseLevel영향 실험 필요)
 ```
 ## DEF
-
+```
+스테이터스DEF = BASE*0.5 + VIT*0.5 + AGI*0.2
+```
 ## MDEF
