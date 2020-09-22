@@ -8,7 +8,7 @@
     * 스테이터스MDEF
 * [ATK](ATK)  
 * [~~MATK~~](MATK)  
-* [~~DEF~~](DEF)  
+* [DEF](DEF)  
 * [~~MDEF~~](MDEF)  
 
 ## 직업별 공식
