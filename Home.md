@@ -9,7 +9,7 @@
 * [ATK](ATK)  
 * [~~MATK~~](MATK)  
 * [DEF](DEF)  
-* [~~MDEF~~](MDEF)  
+* [MDEF](MDEF)  
 
 ## 직업별 공식
 * [로드나이트](LordKnight)
