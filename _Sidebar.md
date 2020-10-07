@@ -14,4 +14,6 @@
 * [HighWizard](HighWizard)	
 * [HighPrist](HighPrist)	
 
+### [정리 전 메모](Memo)
+
 ## [Contact to us](Contact-to-us)
